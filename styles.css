@@ -1,0 +1,25 @@
+body{
+    margin: 20px;
+}
+.pp{
+    width: 150px;
+    
+}
+.card{
+    width: 400px;
+    color: #0a0908;
+    background-color: #c6ac8f;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border: none;
+    border-bottom: solid 6px #5e503f;
+}
+
+        
+
+
+.center{
+    text-align: center;
+}
